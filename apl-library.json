@@ -1,0 +1,20 @@
+{
+  "name": "cosmic_ray",
+  "package": "cosmic_ray",
+  "version": "1.0.0",
+  "title": "مكتبة cosmic_ray — مكتبة cosmic_ray للغة APL للغة APL",
+  "description": "مكتبة cosmic_ray للغة APL. كلمات عربية للغة APL تلف حزمة cosmic_ray.",
+  "entry": "cosmic_ray_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cosmic_ray"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cosmic_ray"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cosmic_ray"
+}
