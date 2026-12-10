@@ -3,7 +3,7 @@
  "package": "cosmic_ray",
  "version": "1.0.0",
  "title": "مكتبة cosmic_ray للغة APL",
- "description": "مكتبة cosmic_ray للغة APL. كلمات عربية للغة APL تلف حزمة cosmic_ray.",
+ "description": "اختبار الطفرات في الكود بأسماء عربية: الإعدادات وأخطاؤها.",
  "entry": "cosmic_ray_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
